@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mm-mcp-images": {
+      "type": "http",
+      "url": "https://mcp-image.marco-markl.at/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mm-mcp-images",
+  "description": "Marketplace für mm-mcp-images. Den Konnektor nutzen nur freigeschaltete Personen.",
+  "owner": {
+    "name": "mm-mcp-images"
+  },
+  "plugins": [
+    {
+      "name": "mm-mcp-images",
+      "source": "./plugins/mm-mcp-images",
+      "description": "mm-mcp-images: Claude erzeugt und bearbeitet Bilder mit GPT Image über Ihren eigenen OpenAI-Key und in Ihrem Budget (Konnektor) und weiß, wie gute Prompts und typische Einsatzzwecke gelingen (Skill)."
+    }
+  ]
+}
