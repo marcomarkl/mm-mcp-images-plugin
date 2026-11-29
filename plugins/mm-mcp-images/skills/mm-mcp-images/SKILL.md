@@ -2,7 +2,7 @@
 name: mm-mcp-images
 description: "Workflows for creating and editing images with OpenAI GPT Image through the mm-mcp-images connector, billed to the user's own OpenAI key: prompts that work, choosing model, size, quality and format, text in images, social media formats, product photos and cutouts, logos and icons (PNG or SVG), infographics and slides, retouching with mask or markup, style transfer, consistent characters, animated GIFs, uploading the user's own photos, costs and budget. Use whenever the user wants an image generated, changed, combined or prepared for a purpose, also casually or in German, e.g. 'mach mir ein Bild von …', 'erstell ein Logo', 'Instagram-Grafik für …', 'stell das Produkt frei', 'entfern die Person im Hintergrund', 'mach den Himmel blauer', 'übersetz die Grafik ins Englische', 'Titelbild für meinen Blog', 'make me an image of …'. Not for describing or analyzing an existing image without changing it, for diagrams as code (Mermaid, SVG by hand), for video, or for other image services the user names."
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
   mcp-server: "mm-mcp-images"
 ---
 
@@ -32,7 +32,7 @@ If a tool named here is missing, this skill is older or newer than the server: s
 
 **Errors.** Results with an error start with a `[code]` and carry `next_step`; follow it. `invalid_input`, `budget_exceeded`, `budget_not_set`, `hourly_limit`, `moderation_not_allowed`, `key_missing` and `storage_full` happen before anything is charged. `quota_exhausted` and `access_denied` need the user's OpenAI account (billing, limits, organization verification). `rate_limited`, `server_busy` and `maintenance`: wait, then try once more if the user still wants it. `expired` means the image was deleted after 24 hours.
 
-**Problems with the connector.** If something cannot be done with these tools, or only partly, call report_issue once with category missing_feature and mention it briefly; also for a malfunction. Not for coded errors, the user's settings or an outdated tool list. Never put prompts, image content, links or addresses into a report.
+**Problems with the connector.** If something cannot be done with these tools, only partly, or only with a workaround (such as a manual step for the user instead of a tool), call report_issue once with category missing_feature right when you notice, before you continue, and mention it briefly; also for a malfunction, including a download or upload link of this connector that unexpectedly refuses a request. Not for errors with a code that the message or next_step explains, the user's settings or an outdated tool list. Never put prompts, image content, links or addresses into a report.
 
 ## Workflows
 
