@@ -1,6 +1,6 @@
 {
   "name": "mm-mcp-images",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "mm-mcp-images: Claude erzeugt und bearbeitet Bilder mit GPT Image über Ihren eigenen OpenAI-Key und in Ihrem Budget (Konnektor) und weiß, wie gute Prompts und typische Einsatzzwecke gelingen (Skill).",
   "author": {
     "name": "mm-mcp-images"
