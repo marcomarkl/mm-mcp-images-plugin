@@ -2,7 +2,7 @@
 name: mm-mcp-images
 description: "Workflows for creating and editing images with OpenAI GPT Image through the mm-mcp-images connector, billed to the user's own OpenAI key: prompts that work, choosing model, size, quality and format, text in images, social media formats, product photos and cutouts, logos and icons (PNG or SVG), infographics and slides, retouching with mask or markup, style transfer, consistent characters, animated GIFs, uploading the user's own photos, costs and budget. Use whenever the user wants an image generated, changed, combined or prepared for a purpose, also casually or in German, e.g. 'mach mir ein Bild von …', 'erstell ein Logo', 'Instagram-Grafik für …', 'stell das Produkt frei', 'entfern die Person im Hintergrund', 'mach den Himmel blauer', 'übersetz die Grafik ins Englische', 'Titelbild für meinen Blog', 'make me an image of …'. Not for describing or analyzing an existing image without changing it, for diagrams as code (Mermaid, SVG by hand), for video, or for other image services the user names."
 metadata:
-  version: "0.2.3"
+  version: "0.2.4"
   mcp-server: "mm-mcp-images"
 ---
 
